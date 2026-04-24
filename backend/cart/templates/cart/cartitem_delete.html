@@ -1,0 +1,21 @@
+{% extends 'base/base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card bg-page border-light shadow-sm">
+                <div class="card-body">
+                    <h3 class="card-title">Supprimer l'article</h3>
+                    <p class="card-text">Voulez-vous vraiment supprimer <strong>{{ object.product.name }}</strong> de votre panier ?</p>
+                    <form method="post">
+                        {% csrf_token %}
+                        <button type="submit" class="btn btn-danger">Oui, supprimer</button>
+                        <a href="{% url 'cart_detail' %}" class="btn btn-secondary ms-2">Annuler</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

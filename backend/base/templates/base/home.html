@@ -1,0 +1,11 @@
+{% extends 'base/base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="text-center py-5 bg-page rounded-4 shadow-sm">
+        <h1 class="display-4">Bienvenue dans SimpliCulinary</h1>
+        <p class="lead mt-3 text-muted-custom">Découvrez nos produits culinaires et ajoutez-les facilement à votre panier.</p>
+        <a class="btn btn-primary btn-lg mt-4" href="{% url 'product_list' %}">Voir nos produits</a>
+    </div>
+</div>
+{% endblock %}
